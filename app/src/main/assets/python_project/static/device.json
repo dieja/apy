@@ -1,0 +1,11 @@
+{
+    "initialized": false,
+    "server_addr": "",
+    "version": 0,
+    "did": 0,
+    "width": 0,
+    "height": 0,
+    "task_id": 0,
+    "status": 0,
+    "current_task_id": 0
+}
